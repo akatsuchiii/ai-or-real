@@ -48,5 +48,17 @@
     "src": "https://i.pinimg.com/736x/25/b0/ff/25b0ff491552c66562ead21dd57a15e4.jpg",
     "ai": false,
     "credit": "https://i.pinimg.com/736x/25/b0/ff/25b0ff491552c66562ead21dd57a15e4.jpg"
+  },
+  {
+    "src": "images/012.jpg",
+    "ai": true
+  },
+  {
+    "src": "images/013.jpg",
+    "ai": true
+  },
+  {
+    "src": "images/014.jpg",
+    "ai": true
   }
 ]
