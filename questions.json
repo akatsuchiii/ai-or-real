@@ -50,5 +50,33 @@
     "src": "images/018.jpg",
     "ai": false,
     "credit": "ホットペッパービューティー / カライング(ing)（利用許諾未確認）"
+  },
+  {
+    "src": "images/019.jpg",
+    "ai": true,
+    "credit": "https://jp.pinterest.com/pin/1128644356640357945/"
+  },
+  {
+    "src": "images/020.jpg",
+    "ai": false,
+    "credit": "https://jp.pinterest.com/pin/1109504058234297507/"
+  },
+  {
+    "src": "images/021.jpg",
+    "ai": false,
+    "credit": "https://jp.pinterest.com/pin/967851776182921292/"
+  },
+  {
+    "src": "images/022.jpg",
+    "ai": false,
+    "credit": "https://jp.pinterest.com/pin/799811215085826763/"
+  },
+  {
+    "src": "images/023.jpg",
+    "ai": true
+  },
+  {
+    "src": "images/024.jpg",
+    "ai": true
   }
 ]
