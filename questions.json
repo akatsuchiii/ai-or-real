@@ -60,5 +60,24 @@
   {
     "src": "images/014.jpg",
     "ai": true
+  },
+  {
+    "src": "images/015.jpg",
+    "ai": false,
+    "credit": "Getty Images / Unsplash (利用許諾未確認)"
+  },
+  {
+    "src": "images/016.jpg",
+    "ai": true
+  },
+  {
+    "src": "images/017.jpg",
+    "ai": false,
+    "credit": "OZmallヘアサロン予約（利用許諾未確認）"
+  },
+  {
+    "src": "images/018.jpg",
+    "ai": false,
+    "credit": "ホットペッパービューティー / カライング(ing)（利用許諾未確認）"
   }
 ]
