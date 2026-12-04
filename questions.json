@@ -73,5 +73,46 @@
   {
     "src": "images/024.jpg",
     "ai": true
+  },
+  {
+    "src": "images/025.jpg",
+    "ai": true
+  },
+  {
+    "src": "images/026.jpg",
+    "ai": false,
+    "credit": "https://jp.pinterest.com/pin/936819160003120798/"
+  },
+  {
+    "src": "images/027.jpg",
+    "ai": true
+  },
+  {
+    "src": "images/028.jpg",
+    "ai": false,
+    "credit": "https://jp.pinterest.com/pin/743445851033776824/"
+  },
+  {
+    "src": "images/029.jpg",
+    "ai": false,
+    "credit": "https://jp.pinterest.com/pin/622622717271593346/"
+  },
+  {
+    "src": "images/030.jpg",
+    "ai": true
+  },
+  {
+    "src": "images/031.jpg",
+    "ai": false,
+    "credit": "https://jp.pinterest.com/pin/1008595279060988017/"
+  },
+  {
+    "src": "images/032.jpg",
+    "ai": false,
+    "credit": "https://jp.pinterest.com/pin/331155378877230064/"
+  },
+  {
+    "src": "images/033.jpg",
+    "ai": true
   }
 ]
