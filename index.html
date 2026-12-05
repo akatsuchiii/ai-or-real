@@ -1,1 +1,45 @@
-<!doctype html><html lang="ja"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>AI or REAL?</title><link rel="stylesheet" href="style.css"><main><header><b>AI / REAL</b><span>VISUAL CHALLENGE</span></header><section id="start"><h1>その写真、<br>本物ですか？</h1><p>AIが作った人物画像と実際の写真。あなたは見分けられる？</p><p id="status">画像を準備中…</p><button class="primary" id="go" disabled>チャレンジ開始</button><p class="muted">正解は最後に公開。画像の読み込みに失敗した場合は開始できません。</p></section><section id="game" hidden><p id="count"></p><progress id="bar"></progress><h2>AI生成？ それとも実写？</h2><img class="photo" id="photo" alt="判定する人物画像"><div class="choices"><button id="ai">AI生成</button><button id="real">実写</button></div></section><section id="end" hidden><h1>RESULT</h1><div class="score" id="score"></div><p id="summary"></p><button class="primary" id="again">もう一度挑戦</button><h2>答え合わせ</h2><div id="review"></div></section></main><script src="script.js"></script></html>
+<!doctype html>
+<html lang="ja">
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width,initial-scale=1">
+    <title>AI or REAL?</title>
+    <link rel="stylesheet" href="style.css">
+    <main>
+        <header>
+            <b>AI / REAL</b>
+            <span>VISUAL CHALLENGE</span>
+        </header>
+        <section id="start">
+            <h1>その写真、<br>本物ですか？</h1>
+            <p>AIが作った人物画像と実際の写真。あなたは見分けられる？</p>
+            <p id="status">画像を準備中…</p>
+            <button class="primary" id="go" disabled>チャレンジ開始</button>
+            <p class="muted">正解は最後に公開。画像の読み込みに失敗した場合は開始できません。</p>
+        </section>
+        <section id="game" hidden>
+            <p id="count">
+            </p>
+            <progress id="bar">
+            </progress>
+            <h2>AI生成？ それとも実写？</h2>
+            <img class="photo" id="photo" alt="判定する人物画像">
+            <div class="choices">
+                <button id="ai">AI生成</button>
+                <button id="real">実写</button>
+            </div>
+        </section>
+        <section id="end" hidden>
+            <h1>RESULT</h1>
+            <div class="score" id="score">
+            </div>
+            <p id="summary">
+            </p>
+            <button class="primary" id="again">もう一度挑戦</button>
+            <h2>答え合わせ</h2>
+            <div id="review">
+            </div>
+        </section>
+    </main>
+    <script src="script.js">
+    </script>
+</html>
