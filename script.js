@@ -1,3 +1,8 @@
+function track(name, params = {}) {
+    if (typeof window.gtag === 'function') {
+        try { window.gtag('event', name, params); } catch (_) { /* Analytics must not interrupt the quiz. */ }
+    }
+}
 let bank=[];
 const $=id=>document.getElementById(id);
 let order=[],answers=[],started=0;
@@ -44,6 +49,7 @@ function start() {
     order=shuffle([...bank]);
     answers=[];
     started=Date.now();
+    track('quiz_start', {question_count: order.length});
     $('start').hidden=true;
     $('end').hidden=true;
     $('game').hidden=false;
@@ -58,6 +64,8 @@ function show() {
 }
 function answer(ai) {
     if(answers.length>=order.length)return;
+    const q = order[answers.length];
+    track('quiz_answer', {question_id: String(bank.indexOf(q)+1), image_id: q.src.split('/').pop().split('?')[0], answer_type: ai ? 'ai' : 'real', actual_type: q.ai ? 'ai' : 'real', is_correct: Number(ai === q.ai)});
     answers.push(ai);
     if(answers.length<order.length)show();
     else finish()
@@ -67,6 +75,7 @@ function finish() {
     $('end').hidden=false;
     let n=answers.filter((a,i)=>a===order[i].ai).length;
     const pct=Math.round(n/order.length*100);
+    track('quiz_complete', {score: pct, correct_count: n, question_count: order.length, duration_seconds: Math.round((Date.now()-started)/1000), perfect_score: Number(n===order.length)});
     $('score').textContent=pct+'%';
     const ranks=[[100,'神の審美眼','あなたの目は、どんな嘘も見逃さない。'],
     [90,'真実の見抜き手','AIもあなたの目は欺けない。'],
@@ -115,6 +124,6 @@ function finish() {
     window.scrollTo(0,0)
 }
 $('go').onclick=start;
-$('again').onclick=start;
+$('again').onclick=()=> { track('quiz_retry'); start(); };
 $('ai').onclick=()=>answer(true);
 $('real').onclick=()=>answer(false);
